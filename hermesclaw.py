@@ -138,22 +138,22 @@ def cmd(state, uid, text):
     c = text.strip().lower()
     if c == "/hermes":
         state.set(uid, Route.HERMES)
-        return "Switched to **Hermes**."
+        return "已切换到 Hermes Agent"
     if c == "/openclaw":
         state.set(uid, Route.OPENCLAW)
-        return "Switched to **OpenClaw**."
+        return "已切换到 OpenClaw"
     if c == "/both":
         state.set(uid, Route.BOTH)
-        return "Switched to **Hermes + OpenClaw**."
+        return "已切换到双引擎模式 (Hermes + OpenClaw)"
     if c == "/whoami":
         route = state.get(uid)
         return (
-            f"**HermesClaw** by X @AaronYonW\n"
-            f"**Current route**: **{route_label(route)}**\n"
-            f"**/hermes** → Hermes only\n"
-            f"**/openclaw** → OpenClaw only\n"
-            f"**/both** → both reply\n"
-            f"**/whoami** → this status"
+            f"HermesClaw 路由状态\n"
+            f"当前路由: {route_label(route)}\n"
+            f"/hermes - 仅 Hermes Agent\n"
+            f"/openclaw - 仅 OpenClaw\n"
+            f"/both - 双引擎同时回复\n"
+            f"/whoami - 查看当前状态"
         )
     return None
 

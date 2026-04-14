@@ -4,6 +4,7 @@
 # Runtime files
 *.log
 router_state.json
+wecom_state.json
 *.tmp
 
 # Python
